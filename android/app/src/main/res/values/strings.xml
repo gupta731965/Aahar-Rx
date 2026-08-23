@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Aahar-Rx</string>
+    <string name="app_subtitle">Cultural-Context Drug Interaction Checker</string>
+
+    <!-- Camera and Capture Workflow -->
+    <string name="step1_title">Step 1: Capture Food</string>
+    <string name="step1_instruction">Capture your meal plate (Cooked Indian/regional food)</string>
+    <string name="step2_title">Step 2: Capture Medicine</string>
+    <string name="step2_instruction">Scan your medicine strip, box, or prescription</string>
+    <string name="capture_food">Capture Food</string>
+    <string name="capture_medicine">Capture Medicine</string>
+    <string name="check_safety">Check Safety</string>
+    <string name="retake">Retake</string>
+    <string name="retake_food">Retake Food</string>
+    <string name="retake_medicine">Retake Medicine</string>
+    <string name="food_captured">Meal plate captured successfully!</string>
+    <string name="medicine_captured">Medicine strip captured successfully!</string>
+    <string name="ready_to_analyze">Both images ready. Tap "Check Safety" to analyze.</string>
+    <string name="analyzing">Analyzing for interactions…</string>
+    <string name="analyzing_title">Analyzing Drug-Diet Interaction…</string>
+    <string name="analyzing_subtitle">Cross-referencing regional diet with pharmaceutical salts via Gemini AI</string>
+
+    <!-- Analysis Results -->
+    <string name="analysis_results">Analysis Results</string>
+    <string name="risk_level">Risk Level</string>
+    <string name="risk_safe">SAFE</string>
+    <string name="risk_moderate">MODERATE</string>
+    <string name="risk_critical">CRITICAL</string>
+    <string name="risk_critical_alert">HIGH-PRIORITY CLINICAL ALERT</string>
+    <string name="risk_moderate_alert">MODERATE INTERACTION CAUTION</string>
+    <string name="risk_safe_alert">NO SIGNIFICANT INTERACTION DETECTED</string>
+
+    <!-- Detailed Section Headers -->
+    <string name="detected_food_title">Identified Regional Food</string>
+    <string name="detected_drug_title">Active Pharmaceutical Salt</string>
+    <string name="clinical_explanation_title">Clinical &amp; Biochemical Mechanism</string>
+    <string name="dietary_action_title">Actionable Dietary Advisory</string>
+    <string name="scientific_references_title">Scientific &amp; AYUSH References</string>
+    <string name="scan_again">Scan Another Meal / Medicine</string>
+
+    <!-- Language Selector -->
+    <string name="language_toggle">Language</string>
+    <string name="language_en">English</string>
+    <string name="language_hi">हिन्दी</string>
+    <string name="lang_code_en">EN</string>
+    <string name="lang_code_hi">HI</string>
+
+    <!-- Error & Status Messages -->
+    <string name="camera_permission_required">Camera permission is required to capture meals and prescriptions.</string>
+    <string name="storage_permission_required">Storage permission is required to process images.</string>
+    <string name="capture_failed">Image capture failed. Please ensure adequate lighting and steady camera.</string>
+    <string name="analysis_failed">Analysis failed. Please ensure the backend is running and retry.</string>
+    <string name="network_error">Unable to connect to Aahar-Rx server. Please check connection.</string>
+    <string name="both_images_required">Please capture both food plate and medicine strip before checking safety.</string>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Primary / Secondary Palette -->
+    <color name="primary">#1B5E20</color>
+    <color name="primary_dark">#0E3E13</color>
+    <color name="primary_variant">#2E7D32</color>
+    <color name="primary_light">#E8F5E9</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#E65100</color>
+    <color name="secondary_variant">#FF8F00</color>
+    <color name="secondary_light">#FFF3E0</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#212121</color>
+    <color name="on_surface_variant">#616161</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="error">#D32F2F</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <!-- Specific Risk Severity Colors Required by Architecture -->
+    <!-- CRITICAL: Red #D32F2F -->
+    <color name="risk_critical">#D32F2F</color>
+    <color name="risk_critical_bg">#FFEBEE</color>
+    <color name="risk_critical_border">#FFCDD2</color>
+
+    <!-- MODERATE: Amber #FFA000 -->
+    <color name="risk_moderate">#FFA000</color>
+    <color name="risk_moderate_bg">#FFF8E1</color>
+    <color name="risk_moderate_border">#FFE082</color>
+
+    <!-- SAFE: Green #388E3C -->
+    <color name="risk_safe">#388E3C</color>
+    <color name="risk_safe_bg">#E8F5E9</color>
+    <color name="risk_safe_border">#C8E6C9</color>
+
+    <!-- Overlays -->
+    <color name="overlay_bg">#B3000000</color>
+    <color name="mode_indicator_bg">#CC000000</color>
+    <color name="semi_transparent_white">#40FFFFFF</color>
+</resources>

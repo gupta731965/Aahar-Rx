@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">आहार-Rx</string>
+    <string name="app_subtitle">सांस्कृतिक संदर्भ दवा-आहार इंटरैक्शन चेकर</string>
+
+    <!-- Camera and Capture Workflow -->
+    <string name="step1_title">चरण 1: भोजन की फ़ोटो लें</string>
+    <string name="step1_instruction">अपने भोजन की थाली (भारतीय/क्षेत्रीय भोजन) की फ़ोटो लें</string>
+    <string name="step2_title">चरण 2: दवाई स्कैन करें</string>
+    <string name="step2_instruction">अपनी दवाई की स्ट्रिप, डिब्बा या पर्चा स्कैन करें</string>
+    <string name="capture_food">भोजन की फ़ोटो लें</string>
+    <string name="capture_medicine">दवाई स्कैन करें</string>
+    <string name="check_safety">सुरक्षा जाँचें</string>
+    <string name="retake">दोबारा लें</string>
+    <string name="retake_food">भोजन दोबारा लें</string>
+    <string name="retake_medicine">दवाई दोबारा लें</string>
+    <string name="food_captured">भोजन की फ़ोटो सफलतापूर्वक ली गई!</string>
+    <string name="medicine_captured">दवाई की फ़ोटो सफलतापूर्वक ली गई!</string>
+    <string name="ready_to_analyze">दोनों फ़ोटो तैयार हैं। विश्लेषण के लिए "सुरक्षा जाँचें" पर टैप करें।</string>
+    <string name="analyzing">इंटरैक्शन की जाँच हो रही है…</string>
+    <string name="analyzing_title">दवा-आहार इंटरैक्शन का विश्लेषण जारी है…</string>
+    <string name="analyzing_subtitle">जेमिनी एआई द्वारा क्षेत्रीय आहार और एलोपैथिक साल्ट्स का मिलान किया जा रहा है</string>
+
+    <!-- Analysis Results -->
+    <string name="analysis_results">विश्लेषण परिणाम</string>
+    <string name="risk_level">जोखिम स्तर</string>
+    <string name="risk_safe">सुरक्षित</string>
+    <string name="risk_moderate">मध्यम जोखिम</string>
+    <string name="risk_critical">गंभीर जोखिम</string>
+    <string name="risk_critical_alert">उच्च प्राथमिकता चिकित्सीय चेतावनी</string>
+    <string name="risk_moderate_alert">मध्यम इंटरैक्शन सावधानी</string>
+    <string name="risk_safe_alert">कोई हानिकारक इंटरैक्शन नहीं मिला</string>
+
+    <!-- Detailed Section Headers -->
+    <string name="detected_food_title">पहचाना गया क्षेत्रीय भोजन</string>
+    <string name="detected_drug_title">सक्रिय औषधीय तत्व (Active Salt)</string>
+    <string name="clinical_explanation_title">चिकित्सीय एवं जैव रासायनिक तंत्र</string>
+    <string name="dietary_action_title">आहार संबंधी व्यावहारिक सलाह</string>
+    <string name="scientific_references_title">वैज्ञानिक एवं आयुष (AYUSH) संदर्भ</string>
+    <string name="scan_again">दूसरा भोजन / दवा स्कैन करें</string>
+
+    <!-- Language Selector -->
+    <string name="language_toggle">भाषा</string>
+    <string name="language_en">English</string>
+    <string name="language_hi">हिन्दी</string>
+    <string name="lang_code_en">EN</string>
+    <string name="lang_code_hi">HI</string>
+
+    <!-- Error & Status Messages -->
+    <string name="camera_permission_required">भोजन और दवा स्कैन करने के लिए कैमरा अनुमति आवश्यक है।</string>
+    <string name="storage_permission_required">फ़ोटो सुरक्षित करने के लिए स्टोरेज अनुमति आवश्यक है।</string>
+    <string name="capture_failed">फ़ोटो लेने में विफल। कृपया पर्याप्त रोशनी में पुनः प्रयास करें।</string>
+    <string name="analysis_failed">विश्लेषण विफल रहा। कृपया सुनिश्चित करें कि बैकएंड चालू है।</string>
+    <string name="network_error">आहार-Rx सर्वर से कनेक्ट नहीं हो पा रहा है। कृपया इंटरनेट जांचें।</string>
+    <string name="both_images_required">कृपया सुरक्षा जाँचने से पहले भोजन और दवाई दोनों की फ़ोटो लें।</string>
+</resources>
